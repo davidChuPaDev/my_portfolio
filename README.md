@@ -2,7 +2,7 @@ Onyango David Onyango — Web Portfolio
 
 A responsive personal portfolio website built with **HTML5**, **CSS3**, and **JavaScript** to showcase my software engineering projects, background, writing, and contact details.
 
-Live Demo: [dave03-code.github.io/my_portfolio](https://dave03-code.github.io/my_portfolio/)
+Live Demo: [my_portfolio](https://dave03-code.github.io/my_portfolio/)
 
 Features
 - Responsive Design: Adapts cleanly across mobile, tablet, and desktop screens.
